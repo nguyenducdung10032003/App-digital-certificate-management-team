@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "652593619633",
+    "project_id": "fa25-prm392-se1836-g5",
+    "storage_bucket": "fa25-prm392-se1836-g5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652593619633:android:9937f883cfab82189f3890",
+        "android_client_info": {
+          "package_name": "com.example.certification_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF22srvHngk7rfb_pb1VCZg5LXG_Ogtvc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

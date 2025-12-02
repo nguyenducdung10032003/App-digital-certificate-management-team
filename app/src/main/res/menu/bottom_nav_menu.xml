@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Dashboard"/>
+    <item
+        android:id="@+id/nav_archive"
+        android:icon="@android:drawable/ic_menu_upload"
+        android:title="Archive"/>
+    <item
+        android:id="@+id/nav_add_cert"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="Upload Cert"/>
+    <item
+        android:id="@+id/nav_manage_tags"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Manage Tags"/>
+    <item
+        android:id="@+id/nav_showcase"
+        android:icon="@android:drawable/ic_menu_share"
+        android:title="Public Portfolio" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Profile"/>
+</menu>

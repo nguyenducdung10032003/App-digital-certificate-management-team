@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvBottomSheetTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Share Certificate"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/tvBottomSheetDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Generate a secure, time-limited link to share your certificate with others."
+        android:textSize="14sp"
+        android:textColor="@android:color/darker_gray"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Expiration Time Section -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Link expires in:"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Radio Group for Expiration Options -->
+    <RadioGroup
+        android:id="@+id/rgExpirationTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp">
+
+        <RadioButton
+            android:id="@+id/rb24Hours"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="24 hours"
+            android:checked="true"
+            android:padding="8dp" />
+
+        <RadioButton
+            android:id="@+id/rb48Hours"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="48 hours (2 days)"
+            android:padding="8dp" />
+
+        <RadioButton
+            android:id="@+id/rb72Hours"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="72 hours (3 days)"
+            android:padding="8dp" />
+
+        <RadioButton
+            android:id="@+id/rb168Hours"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1 week"
+            android:padding="8dp" />
+    </RadioGroup>
+
+    <!-- Action Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/btnCancel"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cancel"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnGenerateLink"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Generate Link" />
+    </LinearLayout>
+
+    <!-- Progress Indicator (hidden by default) -->
+    <LinearLayout
+        android:id="@+id/layoutProgress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp"
+        android:visibility="gone">
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:indeterminate="true" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Generating secure link..."
+            android:textSize="14sp"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+
+</LinearLayout>

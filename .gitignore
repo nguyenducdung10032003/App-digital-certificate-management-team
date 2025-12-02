@@ -1,0 +1,45 @@
+# BUILT FILES & OUTPUT
+# ====================
+# Built directory for the root project
+/build/
+# Built directory for all modules (e.g., app/build/)
+*/build/
+
+# Built artifacts
+*.apk
+*.aab
+*.ap_
+*.jar
+*.war
+
+# SIGNING KEYS (CRITICAL - DO NOT COMMIT)
+# ======================================
+# Keystore files containing signing keys
+*.jks
+*.keystore
+
+# ANDROID STUDIO / INTELLIJ FILES
+# ===============================
+# All .iml files
+*.iml
+
+# Entire .idea directory (IDE project settings)
+/.idea/
+
+# GRADLE
+# ====================
+# Gradle cache
+.gradle/
+# Local configuration file (SDK path, API keys, etc.)
+/local.properties
+
+# SYSTEM FILES
+# =================
+.DS_Store
+Thumbs.db
+
+# NATIVE BUILD (C/C++)
+# ====================
+.externalNativeBuild/
+.cxx/
+/captures/

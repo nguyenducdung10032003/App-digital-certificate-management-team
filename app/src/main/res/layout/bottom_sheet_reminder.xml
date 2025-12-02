@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Set Expiration Reminder"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Get notified before your certificate expires"
+        android:textSize="14sp"
+        android:textColor="@android:color/darker_gray"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Network Status Indicator -->
+    <TextView
+        android:id="@+id/tvNetworkStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🌐 Checking connection..."
+        android:textSize="12sp"
+        android:textStyle="italic"
+        android:padding="8dp"
+        android:background="#F0F0F0"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:visibility="visible" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Remind me:"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="12dp" />
+
+    <RadioGroup
+        android:id="@+id/rgReminderTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp">
+
+        <RadioButton
+            android:id="@+id/rb10Seconds"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="10 seconds (TEST)"
+            android:textColor="#FF0000"
+            android:textStyle="bold"
+            android:checked="true"
+            android:padding="12dp" />
+
+        <RadioButton
+            android:id="@+id/rb1Week"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1 week before expiration"
+            android:padding="12dp" />
+
+        <RadioButton
+            android:id="@+id/rb2Weeks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2 weeks before expiration"
+            android:padding="12dp" />
+
+        <RadioButton
+            android:id="@+id/rb1Month"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1 month before expiration"
+            android:padding="12dp" />
+
+        <RadioButton
+            android:id="@+id/rb3Months"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3 months before expiration"
+            android:padding="12dp" />
+    </RadioGroup>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/btnCancelReminder"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cancel"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnSetReminder"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Set Reminder" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/progressBarReminder"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="16dp"
+        android:visibility="gone" />
+
+</LinearLayout>
